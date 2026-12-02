@@ -501,7 +501,7 @@
       (glinting #f)
     )
     (music
-      (file "/music/forest/forest-sprint.music")
+      (file "/music/forest/granito_village.music")
     )
     (path
       (name "gen17143122812823041222672")
@@ -1167,7 +1167,7 @@
       (glinting #f)
     )
     (music
-      (file "/music/forest/forest-sprint.music")
+      (file "/music/forest/granito_village.music")
     )
     (pushbutton
       (z-pos -99)

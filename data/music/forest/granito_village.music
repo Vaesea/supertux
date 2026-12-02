@@ -1,0 +1,8 @@
+(supertux-music
+  (file "granito_village.ogg")
+  (authors "Vaesea")
+  (license "CC-BY-SA 4.0")
+  (title "Granito Village")
+  (loop-begin 15.36)
+  (loop-at    -1)
+)
